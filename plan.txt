@@ -1,0 +1,53 @@
+DAFTAR FITUR LENGKAP - BALINESEFOOD
+
+A. FITUR DASAR PENGUNJUNG
+ 1. Pencarian berdasarkan nama atau bahan.
+ 2. Filter berdasarkan kategori, asal daerah, dan cita rasa.
+ 3. Daftar makanan.
+ 4. Halaman detail: foto, deskripsi, bahan, bumbu, cara pembuatan, sejarah, dan sumber.
+ 5. Peta makanan khas per kabupaten dan kota.
+ 6. Halaman tentang proyek dan daftar sumber.
+
+B. FITUR ADMIN
+ 7. Login admin.
+ 8. Dasbor jumlah data dan data yang belum lengkap.
+ 9. Tambah, ubah, dan hapus data makanan.
+10. Unggah foto.
+11. Impor CSV dengan peringatan nama duplikat.
+12. Status draf atau terbit.
+
+C. FITUR AI
+13. Tanya jawab makanan Bali: chatbot menjawab hanya dari database, beserta sumbernya.
+14. Pencarian pintar: mengenali beda ejaan (jaja/jaje) dan ciri makanan.
+15. Rekomendasi makanan serupa.
+16. Asisten pengisian data: draf kategori dan deskripsi untuk admin.
+17. Pengenalan makanan dari foto.
+18. Terjemahan otomatis untuk wisatawan.
+19. Pemandu kuliner sesuai preferensi dan lokasi.
+20. Peringatan alergi dan pantangan.
+21. Suara untuk membacakan deskripsi.
+22. Resep dari bahan yang tersedia.
+23. Kuis budaya.
+24. Cek kualitas data: nama mirip, kolom kosong, isi bertentangan.
+25. Paket hidangan otomatis (lauk, sayur, sambal, jajan, minuman).
+26. Perbandingan dua makanan yang mirip.
+27. Ringkasan sejarah, termasuk versi anak-anak.
+28. Rencana wisata kuliner per hari.
+29. Moderasi kiriman dan komentar.
+
+D. FITUR LAIN TANPA AI
+30. Favorit.
+31. Kontribusi warga (resep, foto, nama lokal) dengan verifikasi admin.
+32. Halaman makanan upacara adat.
+33. Kamus istilah (base genep, lawar, jukut).
+34. Bagikan ke WhatsApp dan cetak resep.
+
+SARAN PRIORITAS
+Tahap 1 : Fitur dasar (1-4) dan admin (7-12).
+Tahap 2 : Asisten pengisian data (16) dan pencarian pintar (14).
+Tahap 3 : Kamus istilah (33) dan kontribusi warga (31).
+Tahap 4 : Chatbot (13), setelah deskripsi, bahan, dan sumber lengkap.
+
+CATATAN PENTING
+- Hasil AI (sejarah, resep, deskripsi) harus diverifikasi sebelum diterbitkan.
+- Tanda alergi dan pantangan wajib diperiksa manusia.
