@@ -1,0 +1,58 @@
+AI Development Pipeline
+1. Data Collection
+   
+   Mengumpulkan informasi kuliner Bali.
+2. Data Understanding
+   
+   Memahami struktur dan karakteristik dataset.
+3. Data Cleaning
+   
+   Membersihkan data yang tidak valid.
+4. Data Validation
+   
+   Memastikan kualitas data.
+5. Exploratory Data Analysis (EDA)
+   
+   Menganalisis isi dan distribusi data.
+6. Knowledge Base Preparation
+   
+   Menyusun sumber pengetahuan chatbot.
+7. Text Preprocessing
+   
+   Mempersiapkan teks untuk pencarian.
+8. Text Chunking
+   
+   Memecah informasi menjadi bagian yang mudah dicari.
+9. Text Embedding
+   
+   Mengubah teks menjadi vektor numerik.
+10. Vector Database / Indexing
+    
+    Menyimpan dan mengindeks embedding.
+11. Information Retrieval
+    
+    Mencari informasi yang relevan dengan pertanyaan.
+12. Response Generation
+    
+    Menyusun jawaban chatbot.
+13. AI Evaluation
+    
+    Menguji kualitas pencarian dan jawaban.
+14. Model Optimization
+    
+    Meningkatkan kualitas sistem.
+15. Backend Development
+    
+    Membuat API menggunakan Flask.
+16. Frontend Development
+    
+    Membuat antarmuka menggunakan React.
+17. Integration & Testing
+    
+    Menghubungkan AI, backend, dan frontend.
+18. Deployment
+    
+    Menjalankan aplikasi agar dapat diakses pengguna.
+19. Maintenance
+    
+    Memperbaiki dan memperbarui sistem.

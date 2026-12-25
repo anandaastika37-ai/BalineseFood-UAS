@@ -1,8 +1,4 @@
-"""
-Cara pakai:  py cleaning_makanan_bali.py [file_input] [folder_output]
 
-Isi kosong diambil berurutan dari: duplikat -> baris judul artikel -> isi_manual.csv
-"""
 import re
 import sys
 import unicodedata
